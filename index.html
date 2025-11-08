@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DIE BY THE GUN: The Quick and the Dead</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="crt">
+  <div id="container">
+    <div id="charSelect">
+      <h2>Select Your Outlaw</h2>
+      <div id="outlawChoices" class="char-grid"> </div>
+
+      <h2>Select Your Sheriff Opponent</h2>
+      <div id="sheriffChoices" class="char-grid"></div>
+
+      <div id="difficulty">
+        <label for="mode">Difficulty:</label>
+        <select id="mode">
+          <option value="easy">Easy</option>
+          <option value="normal" selected>Normal</option>
+          <option value="hard">Hard</option>
+        </select>
+      </div>
+
+      <button id="startBtn" disabled>START DUEL</button>
+    </div>
+
+    <div id="arena" style="display:none;">
+      <img id="outlaw" class="char" src="">
+      <img id="sheriff" class="char" src="">
+    </div>
+
+    <div id="msg" style="display:none;">Wait for the signal…</div>
+    <div id="score">Wins: 0 | Losses: 0</div>
+
+    <button id="shootBtn" style="display:none;">FIRE!</button>
+    <button id="resetBtn" style="display:none;">RESET</button>
+  </div>
+
+  <div id="flash"></div>
+
+  <!-- Sound effects -->
+  <audio id="gunshot" src="assets/gunshot.mp3"></audio>
+  <audio id="hit" src="assets/hit.mp3"></audio>
+  <audio id="foul" src="assets/foul.mp3"></audio>
+
+  <script src="game.js"></script>
+  </body>
+  </html>
+</body>
+</html>
